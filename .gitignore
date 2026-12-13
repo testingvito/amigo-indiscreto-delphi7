@@ -1,0 +1,17 @@
+# Archivos temporales y de respaldo de Borland Delphi 7
+*.~*
+*.dcu
+*.ddp
+*.dof
+*.cfg
+*.local
+*.identcache
+
+# Binarios generados
+*.exe
+
+# Datos personales y archivos de prueba
+Tarjetas_Participantes/
+participantes.csv
+Maestro_*.xls
+Maestro_*.csv
