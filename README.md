@@ -78,7 +78,7 @@ La aplicación genera las tarjetas individuales en la subcarpeta `Tarjetas_Parti
 
 ## Créditos y apoyo
 
-Desarrollado por **Víctor Eduardo Carreño Cáceres (@testingvito)**.
+Desarrollado por **Víctor Eduardo Carreño Caces (@testingvito)**.
 
 Si este proyecto le resulta útil, puede apoyar su desarrollo con una contribución voluntaria:
 
